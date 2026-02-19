@@ -30,7 +30,7 @@ local function sendWebhook(isFirstTime)
     local farmed_tokens = current_tokens - initial_tokens
     local farmed_hearts = current_hearts - initial_hearts
 
-    local title = isFirstTime and "🚀 เริ่มต้นการทำงาน (Script Started)" or "📊 รายงานสถานะประจำ 30 นาที"
+    local title = isFirstTime and "🚀 Evade by Focus07x" or "📊 รายงานสถานะ 30 นาที"
     local color = isFirstTime and 65280 or 3447003 -- สีเขียวตอนเริ่ม / สีฟ้าตอนรายงาน
 
     local data = {
@@ -38,7 +38,7 @@ local function sendWebhook(isFirstTime)
             ["title"] = title,
             ["color"] = color,
             ["fields"] = {
-                {["name"] = "👤 ผู้เล่น", ["value"] = player.Name, ["inline"] = true},
+                {["name"] = "👤 Player", ["value"] = player.Name, ["inline"] = true},
                 {["name"] = "🎮 " .. LEVEL_NAME, ["value"] = tostring(current_level), ["inline"] = true},
                 {["name"] = "💰 " .. TOKEN_NAME, ["value"] = current_tokens .. " (เพิ่มขึ้น: " .. farmed_tokens .. ")", ["inline"] = false},
                 {["name"] = "❤️ " .. HEARTS_NAME, ["value"] = current_hearts .. " (เพิ่มขึ้น: " .. farmed_hearts .. ")", ["inline"] = false}
